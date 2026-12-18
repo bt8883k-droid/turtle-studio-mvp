@@ -1,0 +1,7 @@
+node_modules/
+test/fixtures/
+test/output/
+*.zip
+*.log
+.DS_Store
+.env

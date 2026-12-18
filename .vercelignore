@@ -1,0 +1,5 @@
+# 배포에서 제외 (실행에 필요 없는 것)
+test/
+previews/
+*.zip
+serve.sh
